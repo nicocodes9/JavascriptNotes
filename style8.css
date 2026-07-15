@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(250, 164, 132);
+}
+
+.dark {
+  background-color: rgb(1, 65, 49);
+  color: white;
+}
+.light {
+  background-color: rgb(250, 164, 132);
+  color: black;
+}
+.myButton7 {
+  height: 70px;
+  width: 220px;
+  font-size: 16pxpx;
+  background-color: palevioletred;
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+}
